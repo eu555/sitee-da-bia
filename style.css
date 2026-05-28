@@ -1,0 +1,59 @@
+body    {
+    background-color: #ffffff;
+    font-family:sans-serif;
+    text-align: left;
+    margin-top: 50px;
+
+}
+
+header{
+    color:#000000;
+    font-family:'Times New Roman', Times, serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+nav{
+    color: #7c0d0d;
+    font-family:'Times New Roman', Times, serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+a{
+    color: #000000;
+    font-family:'Times New Roman', Times, serif
+    text-align center;
+    margin-top: 50px;
+
+}
+
+h2{
+    color: #7c0d0d;
+    font-family:'Times New Roman', Times, serif;
+    font-size:15 ;
+}
+
+h3{
+    color: #7c0d0d;
+    font-family:'Times New Roman', Times, serif;
+    font-size:large ;
+}
+
+footer{
+    color: #000000;
+    font-family:'Times New Roman', Times, serif;
+    font-size:small ;
+}
+
+button{
+    background-color: #b1b1b1;
+    color: rgb(0, 0, 0);
+    padding: 10px 20px;
+    border: 1px solid black;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.card { background-color: lightblue;
+}
